@@ -24,15 +24,15 @@
 
     <!-- KPI strip -->
   <text x="28" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">ALL-TIME CONTRIBUTIONS</text>
-  <text x="28" y="96" class="sans" font-size="25" font-weight="700" fill="#b45309">114</text>
+  <text x="28" y="96" class="sans" font-size="25" font-weight="700" fill="#b45309">116</text>
   <text x="28" y="113" class="sans" font-size="11" fill="#475569">Since Mar 2015</text>
   <line x1="232" y1="54" x2="232" y2="114" stroke="#e2e8f0" stroke-width="1"/>
   <text x="250" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">LAST 12 MONTHS</text>
-  <text x="250" y="96" class="sans" font-size="25" font-weight="700" fill="#0f766e">52</text>
-  <text x="250" y="113" class="sans" font-size="11" fill="#475569">13 active days</text>
+  <text x="250" y="96" class="sans" font-size="25" font-weight="700" fill="#0f766e">54</text>
+  <text x="250" y="113" class="sans" font-size="11" fill="#475569">14 active days</text>
   <line x1="440" y1="54" x2="440" y2="114" stroke="#e2e8f0" stroke-width="1"/>
   <text x="458" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
-  <text x="458" y="96" class="sans" font-size="25" font-weight="700" fill="#0f172a">18</text>
+  <text x="458" y="96" class="sans" font-size="25" font-weight="700" fill="#0f172a">19</text>
   <text x="458" y="113" class="sans" font-size="11" fill="#475569">Public repos &amp; research forks</text>
   <line x1="648" y1="54" x2="648" y2="114" stroke="#e2e8f0" stroke-width="1"/>
   <text x="666" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">PEAK WEEK (12M)</text>
@@ -102,7 +102,7 @@
     <rect x="782.17" y="205.06" width="10.00" height="10.94" rx="2" fill="#0f766e"/>
     <rect x="797.26" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
     <rect x="812.36" y="210" width="10.00" height="6" rx="2" fill="#0f766e"/>
-    <rect x="827.45" y="210" width="10.00" height="6" rx="2" fill="#0f766e"/>
+    <rect x="827.45" y="208.19" width="10.00" height="7.81" rx="2" fill="#0f766e"/>
 
     <!-- Month labels -->
     <text x="62.6" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Dec</text>
