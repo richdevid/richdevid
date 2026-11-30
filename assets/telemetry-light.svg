@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="264" viewBox="0 0 880 264" role="img" aria-label="GitHub Telemetry for @richdevid">
+  <title>GitHub Telemetry - @richdevid</title>
+  <defs>
+    <clipPath id="telemetryClip-light">
+      <rect x="0.5" y="0.5" width="879" height="263" rx="10"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#telemetryClip-light)">
+    <rect x="0" y="0" width="880" height="264" fill="#fafbfc"/>
+
+    <!-- Top header strip -->
+    <rect x="0" y="0" width="880" height="38" fill="#f1f4f8"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#d8dee6" stroke-width="1"/>
+    <rect x="24" y="15" width="7" height="7" rx="1.5" fill="#0f766e"/>
+    <text x="40" y="23" class="mono" font-size="11" font-weight="700" fill="#0f172a" letter-spacing="0.8">GITHUB TELEMETRY</text>
+    <text x="178" y="23" class="mono" font-size="11" fill="#5b6b80">//</text>
+    <text x="198" y="23" class="mono" font-size="11" font-weight="600" fill="#b45309" letter-spacing="0.6">@RICHDEVID</text>
+    <text x="854" y="23" text-anchor="end" class="mono" font-size="10.5" fill="#5b6b80" letter-spacing="0.5">UPDATED 2026-11-30 UTC</text>
+
+    <!-- KPI strip -->
+  <text x="28" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">ALL-TIME CONTRIBUTIONS</text>
+  <text x="28" y="96" class="sans" font-size="25" font-weight="700" fill="#b45309">114</text>
+  <text x="28" y="113" class="sans" font-size="11" fill="#475569">Since Mar 2015</text>
+  <line x1="232" y1="54" x2="232" y2="114" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="250" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">LAST 12 MONTHS</text>
+  <text x="250" y="96" class="sans" font-size="25" font-weight="700" fill="#0f766e">52</text>
+  <text x="250" y="113" class="sans" font-size="11" fill="#475569">13 active days</text>
+  <line x1="440" y1="54" x2="440" y2="114" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="458" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">PUBLIC REPOSITORIES</text>
+  <text x="458" y="96" class="sans" font-size="25" font-weight="700" fill="#0f172a">18</text>
+  <text x="458" y="113" class="sans" font-size="11" fill="#475569">Public repos &amp; research forks</text>
+  <line x1="648" y1="54" x2="648" y2="114" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="666" y="66" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.6">PEAK WEEK (12M)</text>
+  <text x="666" y="96" class="sans" font-size="25" font-weight="700" fill="#0f172a">32</text>
+  <text x="666" y="113" class="sans" font-size="11" fill="#475569">Nov 2026</text>
+
+    <!-- 52-week contribution cadence chart -->
+    <rect x="24" y="132" width="832" height="110" rx="7" fill="#f1f4f8" stroke="#d8dee6" stroke-width="1"/>
+    <text x="40" y="150" class="mono" font-size="9.5" font-weight="600" fill="#5b6b80" letter-spacing="0.7">52-WEEK CONTRIBUTION CADENCE</text>
+    <text x="840" y="150" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#b45309">PEAK 32 / WK  (NOV 2026)</text>
+
+    <!-- Reference gridlines -->
+    <line x1="40" y1="166" x2="840" y2="166" stroke="#d5dde7" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="40" y1="191" x2="840" y2="191" stroke="#d5dde7" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="40" y1="216" x2="840" y2="216" stroke="#d8dee6" stroke-width="1"/>
+
+    <!-- Weekly bars -->
+    <rect x="42.55" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="57.64" y="210" width="10.00" height="6" rx="2" fill="#0f766e"/>
+    <rect x="72.74" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="87.83" y="203.5" width="10.00" height="12.5" rx="2" fill="#0f766e"/>
+    <rect x="102.92" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="118.02" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="133.11" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="148.21" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="163.3" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="178.4" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="193.49" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="208.58" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="223.68" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="238.77" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="253.87" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="268.96" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="284.06" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="299.15" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="314.25" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="329.34" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="344.43" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="359.53" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="374.62" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="389.72" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="404.81" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="419.91" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="435" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="450.09" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="465.19" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="480.28" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="495.38" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="510.47" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="525.57" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="540.66" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="555.75" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="570.85" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="585.94" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="601.04" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="616.13" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="631.23" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="646.32" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="661.42" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="676.51" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="691.6" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="706.7" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="721.79" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="736.89" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="751.98" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="767.08" y="166" width="10.00" height="50" rx="2" fill="#b45309"/>
+    <rect x="782.17" y="205.06" width="10.00" height="10.94" rx="2" fill="#0f766e"/>
+    <rect x="797.26" y="213" width="10.00" height="3" rx="1.2" fill="#cbd5e1" opacity="0.75"/>
+    <rect x="812.36" y="210" width="10.00" height="6" rx="2" fill="#0f766e"/>
+    <rect x="827.45" y="210" width="10.00" height="6" rx="2" fill="#0f766e"/>
+
+    <!-- Month labels -->
+    <text x="62.6" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Dec</text>
+    <text x="123.0" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Jan</text>
+    <text x="183.4" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Feb</text>
+    <text x="243.8" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Mar</text>
+    <text x="319.2" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Apr</text>
+    <text x="379.6" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">May</text>
+    <text x="455.1" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Jun</text>
+    <text x="515.5" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Jul</text>
+    <text x="575.8" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Aug</text>
+    <text x="651.3" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Sep</text>
+    <text x="711.7" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Oct</text>
+    <text x="772.1" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#5b6b80">Nov</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="263" rx="10" fill="none" stroke="#d8dee6" stroke-width="1"/>
+</svg>
