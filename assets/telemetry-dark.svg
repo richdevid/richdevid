@@ -20,7 +20,7 @@
     <text x="40" y="23" class="mono" font-size="11" font-weight="700" fill="#f1f5f9" letter-spacing="0.8">GITHUB TELEMETRY</text>
     <text x="178" y="23" class="mono" font-size="11" fill="#738297">//</text>
     <text x="198" y="23" class="mono" font-size="11" font-weight="600" fill="#f59e0b" letter-spacing="0.6">@RICHDEVID</text>
-    <text x="854" y="23" text-anchor="end" class="mono" font-size="10.5" fill="#738297" letter-spacing="0.5">UPDATED 2026-12-19 UTC</text>
+    <text x="854" y="23" text-anchor="end" class="mono" font-size="10.5" fill="#738297" letter-spacing="0.5">UPDATED 2026-12-20 UTC</text>
 
     <!-- KPI strip -->
   <text x="28" y="66" class="mono" font-size="9.5" font-weight="600" fill="#738297" letter-spacing="0.6">ALL-TIME CONTRIBUTIONS</text>
@@ -50,8 +50,8 @@
     <line x1="40" y1="216" x2="840" y2="216" stroke="#252e3a" stroke-width="1"/>
 
     <!-- Weekly bars -->
-    <rect x="42.55" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
-    <rect x="57.64" y="203.5" width="10.00" height="12.5" rx="2" fill="#2dd4bf"/>
+    <rect x="42.55" y="203.5" width="10.00" height="12.5" rx="2" fill="#2dd4bf"/>
+    <rect x="57.64" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
     <rect x="72.74" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
     <rect x="87.83" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
     <rect x="102.92" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
@@ -95,29 +95,28 @@
     <rect x="676.51" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
     <rect x="691.6" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
     <rect x="706.7" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
-    <rect x="721.79" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
-    <rect x="736.89" y="166" width="10.00" height="50" rx="2" fill="#f59e0b"/>
-    <rect x="751.98" y="201.94" width="10.00" height="14.06" rx="2" fill="#2dd4bf"/>
-    <rect x="767.08" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
-    <rect x="782.17" y="210" width="10.00" height="6" rx="2" fill="#2dd4bf"/>
-    <rect x="797.26" y="208.19" width="10.00" height="7.81" rx="2" fill="#2dd4bf"/>
-    <rect x="812.36" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
-    <rect x="827.45" y="210" width="10.00" height="6" rx="2" fill="#2dd4bf"/>
+    <rect x="721.79" y="166" width="10.00" height="50" rx="2" fill="#f59e0b"/>
+    <rect x="736.89" y="201.94" width="10.00" height="14.06" rx="2" fill="#2dd4bf"/>
+    <rect x="751.98" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
+    <rect x="767.08" y="210" width="10.00" height="6" rx="2" fill="#2dd4bf"/>
+    <rect x="782.17" y="208.19" width="10.00" height="7.81" rx="2" fill="#2dd4bf"/>
+    <rect x="797.26" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
+    <rect x="812.36" y="210" width="10.00" height="6" rx="2" fill="#2dd4bf"/>
+    <rect x="827.45" y="213" width="10.00" height="3" rx="1.2" fill="#253040" opacity="0.75"/>
 
     <!-- Month labels -->
     <text x="47.5" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Dec</text>
-    <text x="92.8" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Jan</text>
-    <text x="153.2" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Feb</text>
-    <text x="213.6" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Mar</text>
-    <text x="289.1" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Apr</text>
-    <text x="349.4" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">May</text>
-    <text x="424.9" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Jun</text>
-    <text x="485.3" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Jul</text>
-    <text x="545.7" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Aug</text>
-    <text x="621.1" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Sep</text>
-    <text x="681.5" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Oct</text>
-    <text x="741.9" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Nov</text>
-    <text x="817.4" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Dec</text>
+    <text x="138.1" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Feb</text>
+    <text x="198.5" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Mar</text>
+    <text x="274.0" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Apr</text>
+    <text x="334.3" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">May</text>
+    <text x="409.8" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Jun</text>
+    <text x="470.2" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Jul</text>
+    <text x="530.6" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Aug</text>
+    <text x="606.0" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Sep</text>
+    <text x="666.4" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Oct</text>
+    <text x="726.8" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Nov</text>
+    <text x="802.3" y="233" text-anchor="middle" class="mono" font-size="9.5" fill="#738297">Dec</text>
   </g>
 
   <rect x="0.5" y="0.5" width="879" height="263" rx="10" fill="none" stroke="#252e3a" stroke-width="1"/>
